@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ถึงแพร 💖</title>
+
+    <link rel="stylesheet" href="ano.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+<div class="hearts"></div>
+<div class="hearts"></div>
+<div class="hearts"></div>
+
+<div class="box">
+
+    <h1>💌 คำถามสำคัญ 💌</h1>
+
+    <h2>แพรรักเค้ามั้ย 🥺💖</h2>
+
+    <div class="buttons">
+
+        <button onclick="love()">รักที่สุด 💕</button>
+
+        <button id="noBtn">ไม่รัก 😝</button>
+
+    </div>
+
+    <p id="text"></p>
+
+</div>
+
+<script>
+
+function love(){
+
+    document.getElementById("text").innerHTML =
+    "เย้ๆๆ เค้าก็รักแพรที่สุดเลย 💖✨";
+}
+
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", () => {
+
+    const x = Math.random() * 200 - 100;
+    const y = Math.random() * 200 - 100;
+
+    noBtn.style.transform =
+    `translate(${x}px, ${y}px)`;
+});
+
+</script>
+
+</body>
+</html>

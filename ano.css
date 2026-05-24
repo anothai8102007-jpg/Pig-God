@@ -1,0 +1,141 @@
+
+   body{
+    margin: 0;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg,#ffb3c6,#ffc2d1,#ffe5ec);
+
+    overflow: hidden;
+
+    font-family: Arial;
+}
+
+.box{
+
+    background: rgba(255,255,255,0.8);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 30px rgba(255,105,180,0.5);
+
+    z-index: 1;
+}
+
+h1{
+    color: #ff4d88;
+}
+
+h2{
+    color: #ff006e;
+
+    font-size: 32px;
+}
+
+button{
+
+    padding: 12px 24px;
+
+    margin: 10px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+button:hover{
+
+    transform: scale(1.1);
+}
+
+.buttons{
+    position: relative;
+
+    height: 150px;
+}
+
+button:first-child{
+
+    background: #ff4d88;
+
+    color: white;
+}
+
+#noBtn{
+
+    background: white;
+}
+
+#text{
+
+    margin-top: 20px;
+
+    font-size: 22px;
+
+    color: #d63384;
+}
+
+.hearts::before,
+.hearts::after{
+
+    content: "💖 💕 💗 💘";
+
+    position: absolute;
+
+    font-size: 30px;
+
+    width: 100%;
+
+    animation: float 10s linear infinite;
+}
+
+.hearts::after{
+
+    top: 50%;
+
+    animation-duration: 15s;
+}
+
+@keyframes float{
+
+    0%{
+        transform: translateY(100vh);
+    }
+
+    100%{
+        transform: translateY(-120vh);
+    }
+}
+h2{
+
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow: 0 0 10px white;
+    }
+
+    to{
+        text-shadow:
+        0 0 20px #fff,
+        0 0 40px #c77dff;
+    }
+}
